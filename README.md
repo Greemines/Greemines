@@ -7,7 +7,7 @@ I'm a Software Engineering student who genuinely loves coding—well, mostly whe
 
 I have a huge passion for gaming, which naturally drives my interest in game development. My ultimate goal is to design and develop a full game of my own someday. I love approaching technical challenges with a creative mindset and figuring things out as I build!
 
-<p align="center">============================== [ TECH STACK ] ==============================</p>
+
 
 
 ---
