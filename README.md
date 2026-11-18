@@ -1,5 +1,5 @@
 # <p align="center">✦ MINAHIL CHAUDHRY ✦</p>
-<p align="center"><i>Software Engineering Student & Aspiring Game Developer</i></p>
+<p align="center"><i>Software Engineering Student </i></p>
 
 <p align="center">============================== [ ABOUT ME ] ==============================</p>
 
